@@ -98,3 +98,13 @@ def test_vite_is_pinned_to_a_fixed_version():
     resolved = lock["packages"]["node_modules/vite"]
     assert resolved["version"] == "7.3.7"
     assert resolved["resolved"].endswith("/vite-7.3.7.tgz")
+
+
+def test_cross_spawn_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["cross-spawn"] == "7.1.2"
+    resolved = lock["packages"]["node_modules/cross-spawn"]
+    assert resolved["version"] == "7.1.2"
+    assert resolved["resolved"].endswith("/cross-spawn-7.1.2.tgz")
