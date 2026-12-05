@@ -98,3 +98,13 @@ def test_vite_is_pinned_to_a_fixed_version():
     resolved = lock["packages"]["node_modules/vite"]
     assert resolved["version"] == "7.3.7"
     assert resolved["resolved"].endswith("/vite-7.3.7.tgz")
+
+
+def test_tar_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["tar"] == "8.0.2"
+    resolved = lock["packages"]["node_modules/tar"]
+    assert resolved["version"] == "8.0.2"
+    assert resolved["resolved"].endswith("/tar-8.0.2.tgz")
