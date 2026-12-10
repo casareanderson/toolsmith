@@ -25,6 +25,8 @@
     "markdown-it": "14.3.3",
     "zod": "4.6.6",
     "vite": "7.3.7",
-    "tar": "8.0.2"
+    "tar": "8.0.2",
+    "@architect/hydrate": "6.0.2",
+    "@architect/inventory": "6.0.0"
   }
 }
