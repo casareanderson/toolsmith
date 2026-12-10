@@ -108,3 +108,23 @@ def test_tar_is_pinned_to_a_fixed_version():
     resolved = lock["packages"]["node_modules/tar"]
     assert resolved["version"] == "8.0.2"
     assert resolved["resolved"].endswith("/tar-8.0.2.tgz")
+
+
+def test_architect_hydrate_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["@architect/hydrate"] == "6.0.2"
+    resolved = lock["packages"]["node_modules/@architect/hydrate"]
+    assert resolved["version"] == "6.0.2"
+    assert resolved["resolved"].endswith("/hydrate-6.0.2.tgz")
+
+
+def test_architect_inventory_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["@architect/inventory"] == "6.0.0"
+    resolved = lock["packages"]["node_modules/@architect/inventory"]
+    assert resolved["version"] == "6.0.0"
+    assert resolved["resolved"].endswith("/inventory-6.0.0.tgz")
