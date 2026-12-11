@@ -128,3 +128,13 @@ def test_architect_inventory_is_pinned_to_a_fixed_version():
     resolved = lock["packages"]["node_modules/@architect/inventory"]
     assert resolved["version"] == "6.0.0"
     assert resolved["resolved"].endswith("/inventory-6.0.0.tgz")
+
+
+def test_css_what_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["css-what"] == "8.1.0"
+    resolved = lock["packages"]["node_modules/css-what"]
+    assert resolved["version"] == "8.1.0"
+    assert resolved["resolved"].endswith("/css-what-8.1.0.tgz")
