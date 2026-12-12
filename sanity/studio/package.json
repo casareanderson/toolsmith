@@ -27,6 +27,7 @@
     "vite": "7.3.7",
     "tar": "8.0.2",
     "@architect/hydrate": "6.0.2",
-    "@architect/inventory": "6.0.0"
+    "@architect/inventory": "6.0.0",
+    "cross-spawn": "7.1.1"
   }
 }
