@@ -128,3 +128,13 @@ def test_architect_inventory_is_pinned_to_a_fixed_version():
     resolved = lock["packages"]["node_modules/@architect/inventory"]
     assert resolved["version"] == "6.0.0"
     assert resolved["resolved"].endswith("/inventory-6.0.0.tgz")
+
+
+def test_cross_spawn_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["cross-spawn"] == "7.1.1"
+    resolved = lock["packages"]["node_modules/cross-spawn"]
+    assert resolved["version"] == "7.1.1"
+    assert resolved["resolved"].endswith("/cross-spawn-7.1.1.tgz")
