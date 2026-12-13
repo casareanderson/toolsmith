@@ -138,3 +138,13 @@ def test_cross_spawn_is_pinned_to_a_fixed_version():
     resolved = lock["packages"]["node_modules/cross-spawn"]
     assert resolved["version"] == "7.1.1"
     assert resolved["resolved"].endswith("/cross-spawn-7.1.1.tgz")
+
+
+def test_asamuzakjp_css_color_is_pinned_to_a_fixed_version():
+    pkg = _read("package.json")
+    lock = _read("package-lock.json")
+
+    assert pkg["overrides"]["@asamuzakjp/css-color"] == "7.2.0"
+    resolved = lock["packages"]["node_modules/@asamuzakjp/css-color"]
+    assert resolved["version"] == "7.2.0"
+    assert resolved["resolved"].endswith("/css-color-7.2.0.tgz")
