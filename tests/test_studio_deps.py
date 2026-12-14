@@ -144,7 +144,7 @@ def test_asamuzakjp_css_color_is_pinned_to_a_fixed_version():
     pkg = _read("package.json")
     lock = _read("package-lock.json")
 
-    assert pkg["overrides"]["@asamuzakjp/css-color"] == "7.2.0"
+    assert pkg["overrides"]["@asamuzakjp/css-color"] == "8.0.0"
     resolved = lock["packages"]["node_modules/@asamuzakjp/css-color"]
-    assert resolved["version"] == "7.2.0"
-    assert resolved["resolved"].endswith("/css-color-7.2.0.tgz")
+    assert resolved["version"] == "8.0.0"
+    assert resolved["resolved"].endswith("/css-color-8.0.0.tgz")
