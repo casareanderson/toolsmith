@@ -29,6 +29,6 @@
     "@architect/hydrate": "6.0.2",
     "@architect/inventory": "6.0.0",
     "cross-spawn": "7.1.1",
-    "@asamuzakjp/css-color": "7.2.0"
+    "@asamuzakjp/css-color": "8.0.0"
   }
 }
